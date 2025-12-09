@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bulalo Recipe - Ryan Bungalso</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            opacity: 0;
+            animation: fadeIn 1.2s ease forwards;
+            background: url("bul.jpeg") no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        .overlay {
+            background: rgba(255, 255, 255, 0.75);
+            min-height: 100vh;
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(5px);
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            font-size: 1.1rem;
+            padding: 10px 18px;
+            border-radius: 5px;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        nav a:hover {
+            background: #e0e0e0;
+            transform: translateY(-3px);
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            color: #333;
+        }
+
+        h1 {
+            font-size: 3rem;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0); }
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: 40px auto;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+        }
+
+        .recipe-img {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #555;
+            margin-top: 40px;
+            background: rgba(255, 255, 255, 0.8);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="overlay">
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#ingredients">Ingredients</a>
+            <a href="#instructions">Instructions</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <header id="home">
+            <h1>Bulalo Recipe</h1>
+            <p>Learn how to cook a delicious Filipino beef marrow soup!</p>
+        </header>
+
+        <section id="ingredients">
+            <h2>Ingredients</h2>
+            <ul>
+                <li>2 kg beef shank with bone marrow</li>
+                <li>1 large onion, quartered</li>
+                <li>5 cloves garlic, crushed</li>
+                <li>1 small cabbage, cut into wedges</li>
+                <li>3 corn cobs, cut into pieces</li>
+                <li>2-3 pieces potatoes, peeled and quartered</li>
+                <li>1 bunch green onions</li>
+                <li>1 thumb-sized ginger, sliced</li>
+                <li>Salt and pepper to taste</li>
+                <li>8 cups water</li>
+            </ul>
+        </section>
+
+        <section id="instructions">
+            <h2>Instructions</h2>
+            <ol>
+                <li>In a large pot, combine beef shank, water, onion, garlic, and ginger. Bring to a boil.</li>
+                <li>Lower heat and simmer for 2 to 3 hours until beef is tender. Skim off impurities as needed.</li>
+                <li>Add corn and potatoes, cooking until tender (about 20 minutes).</li>
+                <li>Add cabbage and simmer for another 5-10 minutes until softened.</li>
+                <li>Season with salt and pepper to taste.</li>
+                <li>Garnish with green onions and serve hot. Enjoy your Bulalo!</li>
+            </ol>
+        </section>
+
+
+        <footer>© 2025 Ryan Bungalso — All rights reserved.</footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ryan Bungalso</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            opacity: 0;
+            animation: fadeIn 1.2s ease forwards;
+            background: url("ba.jpeg") no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        .overlay {
+            background: rgba(255, 255, 255, 0.75);
+            min-height: 100vh;
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(5px);
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            font-size: 1.1rem;
+            padding: 10px 18px;
+            border-radius: 5px;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        nav a:hover {
+            background: #e0e0e0;
+            transform: translateY(-3px);
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            color: #333;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 3rem;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .profile {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid white;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+            margin-top: 20px;
+            animation: fadeInProfile 1.5s ease forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeInProfile {
+            to { opacity: 1; }
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: 60px auto;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .gallery img:hover {
+            transform: scale(1.06);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #555;
+            margin-top: 40px;
+            background: rgba(255, 255, 255, 0.8);
+        }
+
+        /* Projects cards */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .project-card {
+            background: rgba(255,255,255,0.95);
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 12px;
+        }
+
+        .project-card h3 {
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+            color: #333;
+        }
+
+        .project-card p {
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        /* Make project cards clickable */
+        .projects-grid a.project-card {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="overlay">
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <header id="home">
+            <h1>Ryan Bungalso</h1>
+            <img src="wr.jpg" alt="Profile picture" class="profile" />
+            <p>Welcome to my official website!</p>
+        </header>
+
+        <section id="projects">
+    <h2>Projects</h2>
+    <p>Showcase your work, creations, coding projects, photography, or anything you want to share.</p>
+
+    <div class="projects-grid">
+        <!-- First project links to oh.html -->
+        <a href="STORY OF THE BOOK.html" class="project-card">
+            <img src="ag.jpeg" alt="Project 1">
+            <h3>STORY OF THE BOOK.html</h3>
+            <p>Click to view the project file.</p>
+        </a>
+
+        <!-- Second project links to bull.html -->
+        <a href="bull.html" class="project-card">
+            <img src="bul.jpeg" alt="Bulalo Recipe">
+            <h3>BULALO</h3>
+            <p>Click to view the Bulalo recipe project.</p>
+        </a>
+
+        <!-- Third project links to ice.html -->
+        <a href="ice.html" class="project-card">
+            <img src="ol.jpeg" alt="Ice Cream Order Form">
+            <h3>ICE CREAM</h3>
+            <p>Click to view the Ice Cream order form project.</p>
+        </a>
+
+        <!-- Fourth project links to bike.html -->
+        <a href="bike.html" class="project-card">
+            <img src="more1.jpg" alt="Bike Project">
+            <h3>BIKE</h3>
+            <p>Click to view the Bike project file.</p>
+        </a>
+    </div>
+</section>
+
+
+        <section id="gallery">
+            <h2>Gallery</h2>
+            <p>Here are some of your featured images:</p>
+
+            <div class="gallery">
+                <img src="ww.jpg" alt="Utgs" />
+                <img src="wt.jpg" alt="Kups" />
+                <img src="wu.jpg" alt="Friends Group Photo" />
+                <img src="wi.jpg" alt="Selfie Group Photo" />
+                <img src="wy.jpg" alt="Classroom Group Photo" />
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p><strong>Phone:</strong> 09534377012</p>
+            <p><strong>Email:</strong> bungalsoryan@gmail.com</p>
+        </section>
+
+        <footer>© 2025 Ryan Bungalso — All rights reserved.</footer>
+    </div>
+</body>
+</html>
